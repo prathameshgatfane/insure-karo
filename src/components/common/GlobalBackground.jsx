@@ -1,0 +1,21 @@
+//Component inspired by Kevin Levron:
+//https://x.com/soju22/status/1858925191671271801
+  
+import Ballpit from "../ui/BallPit.jsx";
+
+const GlobalBackground = () => {
+  return (
+        <div style={{position: 'relative', overflow: 'hidden', minHeight: '500px', maxHeight: '500px', width: '100%'}}>
+        <Ballpit
+            count={100}
+            gravity={0.01}
+            friction={0.9975}
+            wallBounce={0.95}
+            followCursor={false}
+        />
+        </div>
+    );      
+
+};
+
+export default GlobalBackground;
